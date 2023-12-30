@@ -31,8 +31,8 @@
 - Method: camelCase - getAll (Bad Example: get_all)
     - Explanation: Use camelCase for method names to improve readability and follow standard naming conventions. For example, a method for retrieving all items can be named `getAll`.
 
-- Method in resource controller: [table](#resorce-table) - store (Bad Example: saveArticle)
-    - Explanation: Use the appropriate [table](#resorce-table) name for methods in resource controllers to indicate the action being performed. For example, a method for storing an article can be named `store`.
+- Method in resource controller: [table](#Resource-table) - store (Bad Example: saveArticle)
+    - Explanation: Use the appropriate [table](#Resource-table) name for methods in resource controllers to indicate the action being performed. For example, a method for storing an article can be named `store`.
 
 - Method in test class: camelCase - testGuestCannotSeeArticle (Bad Example: test_guest_cannot_see_article)
     - Explanation: Use camelCase for method names in test classes to improve readability and follow standard naming conventions. For example, a test method for checking if a guest cannot see an article can be named `testGuestCannotSeeArticle`.
