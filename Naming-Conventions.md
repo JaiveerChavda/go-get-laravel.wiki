@@ -1,10 +1,25 @@
 # Here are some naming conventions for Laravel you should follow.
 
+## Table of Contents
+- [Naming Conventions for Laravel](#naming-conventions-for-laravel)
+  - [Relationships](#relationships)
+  - [Config and Language Files](#config-and-language-files)
+  - [Controllers](#controllers)
+  - [Contracts (Interfaces)](#contracts-interfaces)
+  - [Enums](#enums)
+  - [Database](#database)
+  - [Requests and Forms](#requests-and-forms)
+  - [Methods](#methods)
+  - [Objects and Variables](#objects-and-variables)
+  - [Routes](#routes)
+  - [Views](#views)
+- [Resource Table](#resource-table)
+
 ## Naming Conventions for Laravel
 
 ### Relationships
-- All other relationships: plural - articleComments (Bad Examples: articleComment, article_comments)
-- hasOne or belongsTo relationship: singular - articleComment (Bad Examples: articleComments, article_comment)
+- All other relationships: plural - article_comments (Bad Examples: articleComment, article_comments)
+- hasOne or belongsTo relationship: singular - article_comment (Bad Examples: articleComments, article_comment)
 
 ### Config and Language Files
 - Config: snake_case - google_calendar.php (Bad Examples: googleCalendar.php, google-calendar.php)
@@ -33,12 +48,12 @@
 - Method in resource controller: [table](#Resource-table) - store (Bad Example: saveArticle)
 
 ### Methods
-- Method: camelCase - getAll (Bad Example: get_all)
-- Method in test class: camelCase - testGuestCannotSeeArticle (Bad Example: test_guest_cannot_see_article)
+- Method: camelCase - get_all (Bad Example: getAll)
+- Method in test class: camelCase - test_guest_cannot_see_article (Bad Example: testGuestCannotSeeArticle)
 
 ### Objects and Variables
-- Object: descriptive, singular - $activeUser = User::active()->first() (Bad Examples: $users, $obj)
-- Variable: camelCase - $articlesWithAuthor (Bad Example: $articles_with_author)
+- Object: descriptive, singular - $active_user = User::active()->first() (Bad Examples: $users, $obj)
+- Variable: camelCase - $articles_with_author (Bad Example: $articlesWithAuthor)
 
 ### Routes
 - Route: plural - articles/1 (Bad Example: article/1)
@@ -46,6 +61,43 @@
 
 ### Views
 - View: kebab-case - show-filtered.blade.php (Bad Examples: showFiltered.blade.php, show_filtered.blade.php)
+
+### Tests
+- Test class: singular, descriptive - ArticleControllerTest (Bad Example: ArticlesControllerTest)
+- Test method: camelCase, descriptive - test_guest_cannot_see_article (Bad Example: testGuestCannotSeeArticle)
+
+### Constants
+- Constant: uppercase, snake_case - MAX_ATTEMPTS (Bad Example: maxAttempts)
+
+### Helper Functions
+- Function: camelCase - generateToken (Bad Example: generate_token)
+
+### Middleware
+- Middleware: singular, descriptive - AuthenticateUser (Bad Example: AuthenticateUsers)
+
+### Traits
+- Trait: adjective or noun - HasPermissions (Bad Examples: HasPermission, PermissionTrait)
+
+### Exceptions
+- Exception: singular, descriptive - InvalidCredentialsException (Bad Example: InvalidCredentialException)
+
+### Events
+- Event: past tense, descriptive - UserLoggedIn (Bad Example: UserLogin)
+
+### Jobs
+- Job: descriptive, present tense - SendEmail (Bad Example: EmailSender)
+
+### Queues
+- Queue: descriptive, present tense - ProcessPayment (Bad Example: PaymentProcessor)
+
+### Policies
+- Policy: singular, descriptive - ArticlePolicy (Bad Example: ArticlesPolicy)
+
+### Factories
+- Factory: singular, descriptive - UserFactory (Bad Example: UsersFactory)
+
+### Seeders
+- Seeder: plural, descriptive - UsersTableSeeder (Bad Example: UserTableSeeder)
 
 ## Resource Table
 | Verb      | URI                        | Action  | Route Name          |
