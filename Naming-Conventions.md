@@ -19,10 +19,12 @@
 
 ### Relationships
 - All other relationships: plural, camelCase
-> [!TIP] Good Examples:
+> [!TIP] 
+> Good Examples:
 >  - articles, roles, permissions, articles, comments, photos, childComments
 
-> [!WARNING] Bad Examples:
+> [!WARNING] 
+> Bad Examples:
 >  - getArticles, article, child_comments, ChildComments
 
 - hasOne or belongsTo relationship: singular, camelCase
@@ -30,7 +32,8 @@
 > Good Examples:
 >  - article, comment, photo, childComment
 
-> [!WARNING] Bad Examples:
+> [!WARNING] 
+> Bad Examples:
 >  - getArticle, articles, child_comments, ChildComment
 
 ### Config and Language Files
