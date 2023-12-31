@@ -26,7 +26,8 @@
 >  - getArticles, article, child_comments, ChildComments
 
 - hasOne or belongsTo relationship: singular, camelCase
-> [!TIP] Good Examples:
+> [!TIP] 
+> Good Examples:
 >  - article, comment, photo, childComment
 
 > [!WARNING] Bad Examples:
