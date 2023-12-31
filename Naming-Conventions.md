@@ -37,82 +37,344 @@
 >  - getArticle, articles, child_comments, ChildComment
 
 ### Config and Language Files
-- Config: snake_case - google_calendar.php (Bad Examples: googleCalendar.php, google-calendar.php)
-- Config and language files index: snake_case - articles_enabled (Bad Examples: ArticlesEnabled; articles-enabled)
+- Config: snake_case 
+
+> [!TIP]
+> Good Examples:
+>  - articles_enabled, roles_enabled, permissions_enabled
+
+> [!WARNING]
+> Bad Examples:
+>  - ArticlesEnabled, roles-enabled, permissionsEnabled
+
+- Config and language files index: snake_case
+
+> [!TIP]
+> Good Examples:
+>  - articles_enabled, roles_enabled, permissions_enabled
+
+> [!WARNING]
+> Bad Examples:
+>  - ArticlesEnabled, roles-enabled, permissionsEnabled
 
 ### Controllers
-- Controller: singular - ArticleController (Bad Example: ArticlesController)
+- Controller: singular 
+> [!TIP]
+> Good Examples:
+>  - ArticleController, UserController, RoleController, PermissionController
+
+> [!WARNING]
+> Bad Examples:
+>  - ArticlesController, Users, Roles, Permissions
+
+- Method: camelCase or 7 restful methods
+> [!TIP]
+> Good Examples:
+>  - index, store, create, show, update, destroy, edit
+
+> [!WARNING]
+> Bad Examples:
+>  - getAll, createNew, storeArticle, showArticle, updateArticle, deleteArticle, editArticle
+
 
 ### Contracts (Interfaces)
-- Contract (interface): adjective or noun - AuthenticationInterface (Bad Examples: Authenticatable, IAuthentication)
+- Contract (interface): adjective or noun 
+> [!TIP]
+> Good Examples:
+>  - Authenticatable, Authorizable, CanResetPassword, MustVerifyEmail
+
+> [!WARNING]
+> Bad Examples:
+>  - Authentication, Authorization, ResetPassword, VerifyEmail
 
 ### Enums
-- Enum: singular - UserType (Bad Examples: UserTypes, UserTypeEnum)
+- Enum (interface): singular 
+> [!TIP]
+> Good Example:
+>  - UserType
+
+> [!WARNING]
+> Bad Examples:
+>  - UserTypes, UserTypeEnum
 
 ### Database
-- Foreign key: singular model name with _id suffix - article_id (Bad Examples: ArticleId, id_article, articles_id)
-- Migration: 2017_01_01_000000_create_articles_table (Bad Example: 2017_01_01_000000_articles)
-- Model: singular - User (Bad Example: Users)
-- Pivot table: singular model names in alphabetical order - article_user (Bad Examples: user_article, articles_users)
-- Primary key: id (Bad Example: custom_id)
-- Table: plural - article_comments (Bad Examples: article_comment, articleComments)
-- Table column: snake_case without model name - meta_title (Bad Examples: MetaTitle; article_meta_title)
+- Foreign key (interface): singular model name with _id suffix 
+> [!TIP]
+> Good Example:
+>  - article_id
+
+> [!WARNING]
+> Bad Examples:
+>  - ArticleId, id_article, articles_id
+
+- Migration (interface): YYYY_MM_DD_HHMMSS_create_table_name 
+> [!TIP]
+> Good Example:
+>  - 2017_01_01_000000_create_articles_table
+
+> [!WARNING]
+> Bad Example:
+>  - 2017_01_01_000000_articles
+
+- Model (interface): singular 
+> [!TIP]
+> Good Example:
+>  - User
+
+> [!WARNING]
+> Bad Example:
+>  - Users
+
+- Pivot table (interface): singular model names in alphabetical order 
+> [!TIP]
+> Good Example:
+>  - article_user
+
+> [!WARNING]
+> Bad Examples:
+>  - user_article, articles_users
+
+- Primary key (interface): id 
+> [!TIP]
+> Good Example:
+>  - id
+
+> [!WARNING]
+> Bad Example:
+>  - custom_id
+
+- Table (interface): plural 
+> [!TIP]
+> Good Example:
+>  - article_comments
+
+> [!WARNING]
+> Bad Examples:
+>  - article_comment, articleComments
+
+- Table column (interface): snake_case without model name 
+> [!TIP]
+> Good Example:
+>  - meta_title
+
+> [!WARNING]
+> Bad Examples:
+>  - MetaTitle; article_meta_title
 
 ### Requests and Forms
-- FormRequest: singular - UpdateUserRequest (Bad Examples: UpdateUserFormRequest, UserFormRequest, UserRequest)
-- Method in resource controller: [table](#Resource-table) - store (Bad Example: saveArticle)
+- FormRequest (interface): singular 
+> [!TIP]
+> Good Example:
+>  - UpdateUserRequest
+
+> [!WARNING]
+> Bad Examples:
+>  - UpdateUserFormRequest, UserFormRequest, UserRequest
+
+- Method in resource controller (interface): [table](#Resource-table) 
+> [!TIP]
+> Good Example:
+>  - store
+
+> [!WARNING]
+> Bad Example:
+>  - saveArticle
 
 ### Methods
-- Method: camelCase - get_all (Bad Example: getAll)
-- Method in test class: camelCase - test_guest_cannot_see_article (Bad Example: testGuestCannotSeeArticle)
+- Method (interface): camelCase 
+> [!TIP]
+> Good Example:
+>  - get_all
+
+> [!WARNING]
+> Bad Example:
+>  - getAll
+
+- Method in test class (interface): camelCase 
+> [!TIP]
+> Good Example:
+>  - test_guest_cannot_see_article
+
+> [!WARNING]
+> Bad Example:
+>  - testGuestCannotSeeArticle
 
 ### Objects and Variables
-- Object: descriptive, singular - $active_user = User::active()->first() (Bad Examples: $users, $obj)
-- Variable: camelCase - $articles_with_author (Bad Example: $articlesWithAuthor)
+- Object (interface): descriptive, singular 
+> [!TIP]
+> Good Example:
+>  - $active_user = User::active()->first()
+
+> [!WARNING]
+> Bad Examples:
+>  - $users, $obj
+
+- Variable (interface): camelCase 
+> [!TIP]
+> Good Example:
+>  - $articles_with_author
+
+> [!WARNING]
+> Bad Example:
+>  - $articlesWithAuthor
 
 ### Routes
-- Route: plural - articles/1 (Bad Example: article/1)
-- Route name: snake_case with dot notation - users.show_active (Bad Examples: users.show-active, show-active-users)
+- Route (interface): plural 
+> [!TIP]
+> Good Example:
+>  - articles/1
+
+> [!WARNING]
+> Bad Example:
+>  - article/1
+
+- Route name (interface): snake_case with dot notation 
+> [!TIP]
+> Good Example:
+>  - users.show_active
+
+> [!WARNING]
+> Bad Examples:
+>  - users.show-active, show-active-users
 
 ### Views
-- View: kebab-case - show-filtered.blade.php (Bad Examples: showFiltered.blade.php, show_filtered.blade.php)
+- View (interface): kebab-case 
+> [!TIP]
+> Good Example:
+>  - show-filtered.blade.php
+
+> [!WARNING]
+> Bad Examples:
+>  - showFiltered.blade.php, show_filtered.blade.php
 
 ### Tests
-- Test class: singular, descriptive - ArticleControllerTest (Bad Example: ArticlesControllerTest)
-- Test method: camelCase, descriptive - test_guest_cannot_see_article (Bad Example: testGuestCannotSeeArticle)
+- Test class (interface): singular, descriptive 
+> [!TIP]
+> Good Example:
+>  - ArticleControllerTest
+
+> [!WARNING]
+> Bad Example:
+>  - ArticlesControllerTest
+
+- Test method (interface): camelCase, descriptive 
+> [!TIP]
+> Good Example:
+>  - test_guest_cannot_see_article
+
+> [!WARNING]
+> Bad Example:
+>  - testGuestCannotSeeArticle
 
 ### Constants
-- Constant: uppercase, snake_case - MAX_ATTEMPTS (Bad Example: maxAttempts)
+- Constant (interface): uppercase, snake_case 
+> [!TIP]
+> Good Example:
+>  - MAX_ATTEMPTS
+
+> [!WARNING]
+> Bad Example:
+>  - maxAttempts
 
 ### Helper Functions
-- Function: camelCase - generateToken (Bad Example: generate_token)
+- Function (interface): camelCase 
+> [!TIP]
+> Good Example:
+>  - generateToken
+
+> [!WARNING]
+> Bad Example:
+>  - generate_token
 
 ### Middleware
-- Middleware: singular, descriptive - AuthenticateUser (Bad Example: AuthenticateUsers)
+- Middleware (interface): singular, descriptive 
+> [!TIP]
+> Good Example:
+>  - AuthenticateUser
+
+> [!WARNING]
+> Bad Example:
+>  - AuthenticateUsers
 
 ### Traits
-- Trait: adjective or noun - HasPermissions (Bad Examples: HasPermission, PermissionTrait)
+- Trait (interface): adjective or noun 
+> [!TIP]
+> Good Example:
+>  - HasPermissions
+
+> [!WARNING]
+> Bad Examples:
+>  - HasPermission, PermissionTrait
 
 ### Exceptions
-- Exception: singular, descriptive - InvalidCredentialsException (Bad Example: InvalidCredentialException)
+- Exception (interface): singular, descriptive 
+> [!TIP]
+> Good Example:
+>  - InvalidCredentialsException
+
+> [!WARNING]
+> Bad Example:
+>  - InvalidCredentialException
 
 ### Events
-- Event: past tense, descriptive - UserLoggedIn (Bad Example: UserLogin)
+- Event (interface): past tense, descriptive 
+> [!TIP]
+> Good Example:
+>  - UserLoggedIn
+
+> [!WARNING]
+> Bad Example:
+>  - UserLogin
 
 ### Jobs
-- Job: descriptive, present tense - SendEmail (Bad Example: EmailSender)
+- Job (interface): descriptive, present tense 
+> [!TIP]
+> Good Example:
+>  - SendEmail
+
+> [!WARNING]
+> Bad Example:
+>  - EmailSender
 
 ### Queues
-- Queue: descriptive, present tense - ProcessPayment (Bad Example: PaymentProcessor)
+- Queue (interface): descriptive, present tense 
+> [!TIP]
+> Good Example:
+>  - ProcessPayment
+
+> [!WARNING]
+> Bad Example:
+>  - PaymentProcessor
 
 ### Policies
-- Policy: singular, descriptive - ArticlePolicy (Bad Example: ArticlesPolicy)
+- Policy (interface): singular, descriptive 
+> [!TIP]
+> Good Example:
+>  - ArticlePolicy
+
+> [!WARNING]
+> Bad Example:
+>  - ArticlesPolicy
 
 ### Factories
-- Factory: singular, descriptive - UserFactory (Bad Example: UsersFactory)
+- Factory (interface): singular, descriptive 
+> [!TIP]
+> Good Example:
+>  - UserFactory
+
+> [!WARNING]
+> Bad Example:
+>  - UsersFactory
 
 ### Seeders
-- Seeder: plural, descriptive - UsersTableSeeder (Bad Example: UserTableSeeder)
+- Seeder (interface): plural, descriptive 
+> [!TIP]
+> Good Example:
+>  - UsersTableSeeder
+
+> [!WARNING]
+> Bad Example:
+>  - UserTableSeeder
 
 ## Resource Table
 | Verb      | URI                        | Action  | Route Name          |
