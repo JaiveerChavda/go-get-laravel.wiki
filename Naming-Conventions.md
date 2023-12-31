@@ -257,7 +257,7 @@
 > Bad Example:
 >  - ArticlesControllerTest
 
-- Test method (interface): camelCase, descriptive 
+- Test method (interface): snake_case, descriptive 
 > [!TIP]
 > Good Example:
 >  - test_guest_cannot_see_article
