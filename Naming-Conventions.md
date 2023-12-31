@@ -18,8 +18,19 @@
 ## Naming Conventions for Laravel
 
 ### Relationships
-- All other relationships: plural - article_comments (Bad Examples: articleComment, article_comments)
-- hasOne or belongsTo relationship: singular - article_comment (Bad Examples: articleComments, article_comment)
+- All other relationships: plural, camelCase
+> [!TIP] Good Examples:
+>  - articles, roles, permissions, articles, comments, photos, childComments
+
+> [!WARNING] Bad Examples:
+>  - getArticles, article, child_comments, ChildComments
+
+- hasOne or belongsTo relationship: singular, camelCase
+> [!TIP] Good Examples:
+>  - article, comment, photo, childComment
+
+> [!WARNING] Bad Examples:
+>  - getArticle, articles, child_comments, ChildComment
 
 ### Config and Language Files
 - Config: snake_case - google_calendar.php (Bad Examples: googleCalendar.php, google-calendar.php)
