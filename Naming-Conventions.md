@@ -184,20 +184,20 @@
 - Method (interface): camelCase 
 > [!TIP]
 > Good Example:
->  - get_all
+>  - getAll
 
 > [!WARNING]
 > Bad Example:
->  - getAll
+>  - get_all
 
 - Method in test class (interface): camelCase 
 > [!TIP]
 > Good Example:
->  - test_guest_cannot_see_article
+>  - testGuestCannotSeeArticle
 
 > [!WARNING]
 > Bad Example:
->  - testGuestCannotSeeArticle
+>  - test_guest_cannot_see_article
 
 ### Objects and Variables
 - Object (interface): descriptive, singular 
@@ -212,11 +212,11 @@
 - Variable (interface): camelCase 
 > [!TIP]
 > Good Example:
->  - $articles_with_author
+>  - $articlesWithAuthor
 
 > [!WARNING]
 > Bad Example:
->  - $articlesWithAuthor
+>  - $articles_with_author
 
 ### Routes
 - Route (interface): plural 
